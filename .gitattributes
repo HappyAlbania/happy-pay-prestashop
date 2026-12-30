@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.png binary
+
+# Not part of the ZIP file, see bin/build-zip.sh
+/.editorconfig export-ignore
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/.php-cs-fixer.dist.php export-ignore
+/bin export-ignore
+/CONTRIBUTING.md export-ignore
+/docs export-ignore
+/README.md export-ignore
+/SECURITY.md export-ignore
+/tests export-ignore

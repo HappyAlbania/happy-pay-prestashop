@@ -1,0 +1,4 @@
+/config*.xml
+/dist/
+/vendor/
+.DS_Store

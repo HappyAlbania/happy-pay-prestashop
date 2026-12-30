@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/happypay/controllers/admin/AdminHappypayOrderController.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="8e50f3c908320f9223d88e1b78cbcfcd">
+        <source>Happy Pay refunded %amount% ALL.</source>
+        <target>Happy Pay rimbursoi %amount% ALL.</target>
+        <note>Line: 34</note>
+      </trans-unit>
+      <trans-unit id="27f6f9f3f34b496c3ad250c034511600">
+        <source>The status was fetched from Happy Pay.</source>
+        <target>Statusi u mor nga Happy Pay.</target>
+        <note>Line: 37</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/happypay.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="3d276d4ddd1726c655343ab3a686c0f3">
+        <source>Customers pay with their Happy Wallet or in monthly installments.</source>
+        <target>Klientët paguajnë me Happy Wallet ose me këste mujore.</target>
+        <note>Line: 49</note>
+      </trans-unit>
+      <trans-unit id="f8259a75974c5c4b702b286eb0a9ef9a">
+        <source>The credentials will be deleted, and orders that still wait for a payment will not be updated any more. Continue?</source>
+        <target>Kredencialet do të fshihen dhe porositë që presin ende pagesën nuk do të përditësohen më. Të vazhdohet?</target>
+        <note>Line: 50</note>
+      </trans-unit>
+      <trans-unit id="1b471d9b272fb2579da02cc22971f999">
+        <source>Happy Pay needs PHP %version% or newer with the curl extension.</source>
+        <target>Happy Pay kërkon PHP %version% ose më të re, me shtesën curl.</target>
+        <note>Line: 61</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/src/OrderPanel.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="734d79cd097f8ba0997fa1544022a385">
+        <source>Waiting for the customer</source>
+        <target>Në pritje të klientit</target>
+        <note>Line: 75</note>
+      </trans-unit>
+      <trans-unit id="e0010a0a1a3259ab5c06a19bad532851">
+        <source>Paid</source>
+        <target>Paguar</target>
+        <note>Line: 76</note>
+      </trans-unit>
+      <trans-unit id="97449679c53d7f8db90cbc38b287495a">
+        <source>Ended without a payment</source>
+        <target>Përfundoi pa pagesë</target>
+        <note>Line: 77</note>
+      </trans-unit>
+      <trans-unit id="0d597e7cbf5cc02b760e5c87ee728c9d">
+        <source>Happy Wallet</source>
+        <target>Happy Wallet</target>
+        <note>Line: 80</note>
+      </trans-unit>
+      <trans-unit id="ba5376b5ba3216a7a51eabb18265d921">
+        <source>Installments</source>
+        <target>Këste</target>
+        <note>Line: 81</note>
+      </trans-unit>
+      <trans-unit id="c453a4b8e8d98e82f35b67f433e3b4da">
+        <source>Payment</source>
+        <target>Pagesa</target>
+        <note>Line: 85</note>
+      </trans-unit>
+      <trans-unit id="33ad1be3df08651d0f7f9b52388e683f">
+        <source>Paid with</source>
+        <target>Paguar me</target>
+        <note>Line: 86</note>
+      </trans-unit>
+      <trans-unit id="b2f40690858b404ed10e62bdf422c704">
+        <source>Amount</source>
+        <target>Shuma</target>
+        <note>Line: 87</note>
+      </trans-unit>
+      <trans-unit id="63d5049791d9d79d86e9a108b0a999ca">
+        <source>Reference</source>
+        <target>Referenca</target>
+        <note>Line: 88</note>
+      </trans-unit>
+      <trans-unit id="b8ad6611d7027da22f7b7f499c6c9bbb">
+        <source>Loan status</source>
+        <target>Statusi i kredisë</target>
+        <note>Line: 89</note>
+      </trans-unit>
+      <trans-unit id="8cb0a711d63427924ad51a8be3e14c24">
+        <source>Payment request</source>
+        <target>Kërkesa e pagesës</target>
+        <note>Line: 90</note>
+      </trans-unit>
+      <trans-unit id="a788e8981ac5374d6c84b795ecf68d14">
+        <source>The payment page was opened.</source>
+        <target>U hap faqja e pagesës.</target>
+        <note>Line: 106</note>
+      </trans-unit>
+      <trans-unit id="cae6774db8c90cbe0392bc4d2f14e193">
+        <source>The payment page could not be opened, so the order was cancelled. %error%</source>
+        <target>Faqja e pagesës nuk mund të hapej, prandaj porosia u anulua. %error%</target>
+        <note>Line: 108</note>
+      </trans-unit>
+      <trans-unit id="5a77eeec7f28f75bed91b2c2fcbf5b32">
+        <source>Happy Pay approved the installments. The customer still has to sign the contract. Do not ship yet.</source>
+        <target>Happy Pay i miratoi këstet. Klienti duhet ende të nënshkruajë kontratën. Mos e dërgoni ende porosinë.</target>
+        <note>Line: 110</note>
+      </trans-unit>
+      <trans-unit id="288a6c857046fa300aba339048a5ac6e">
+        <source>Paid in installments: %amount% ALL.</source>
+        <target>Paguar me këste: %amount% ALL.</target>
+        <note>Line: 113</note>
+      </trans-unit>
+      <trans-unit id="7fa1bd96d9c774daaf6605c13ea0df95">
+        <source>Paid with the Happy Wallet: %amount% ALL.</source>
+        <target>Paguar me Happy Wallet: %amount% ALL.</target>
+        <note>Line: 114</note>
+      </trans-unit>
+      <trans-unit id="643bae15d3a86e0bfbe73f32ceb286c4">
+        <source>Happy Pay received %received% ALL, but the order total is %total% ALL. Check the order before you ship it.</source>
+        <target>Happy Pay mori %received% ALL, por totali i porosisë është %total% ALL. Kontrollojeni porosinë para se ta dërgoni.</target>
+        <note>Line: 116</note>
+      </trans-unit>
+      <trans-unit id="fa7db0782bf21280bc106dd80180ab72">
+        <source>The payment arrived after the order was cancelled, so the order is active again. Check that the products are still in stock.</source>
+        <target>Pagesa mbërriti pasi porosia ishte anuluar, prandaj porosia është sërish aktive. Kontrolloni nëse produktet janë ende në gjendje.</target>
+        <note>Line: 118</note>
+      </trans-unit>
+      <trans-unit id="4f67c5c2e02c747f483260621340e065">
+        <source>Happy Pay received a payment for this order, but the order had already been moved on. If the customer has paid twice, refund this payment.</source>
+        <target>Happy Pay mori një pagesë për këtë porosi, por porosia kishte kaluar tashmë në një status tjetër. Nëse klienti ka paguar dy herë, rimbursojeni këtë pagesë.</target>
+        <note>Line: 120</note>
+      </trans-unit>
+      <trans-unit id="452a16e56a0f8cbd7fa686bae9c19241">
+        <source>The payment was cancelled on the payment page.</source>
+        <target>Pagesa u anulua në faqen e pagesës.</target>
+        <note>Line: 122</note>
+      </trans-unit>
+      <trans-unit id="76bd83c18f632ed0017e04e02d66d322">
+        <source>The customer cancelled the payment and went back to the cart.</source>
+        <target>Klienti e anuloi pagesën dhe u kthye te shporta.</target>
+        <note>Line: 124</note>
+      </trans-unit>
+      <trans-unit id="59da7d521a13a68275f2a479e16ce3bd">
+        <source>The customer placed a new order instead.</source>
+        <target>Klienti bëri një porosi të re në vend të kësaj.</target>
+        <note>Line: 126</note>
+      </trans-unit>
+      <trans-unit id="3536488c547f6b9bcc27fd088c09ef66">
+        <source>Not paid in time.</source>
+        <target>Nuk u pagua brenda afatit.</target>
+        <note>Line: 128</note>
+      </trans-unit>
+      <trans-unit id="689892864fe27c7fdb102fc80c4b3c92">
+        <source>The installment application ended: %status%.</source>
+        <target>Aplikimi për këste përfundoi: %status%.</target>
+        <note>Line: 130</note>
+      </trans-unit>
+      <trans-unit id="cd91b3095069dc50938d2f7c6efc7cc2">
+        <source>The payment page was closed, because the order status was changed.</source>
+        <target>Faqja e pagesës u mbyll, sepse statusi i porosisë u ndryshua.</target>
+        <note>Line: 132</note>
+      </trans-unit>
+      <trans-unit id="3f9256fa9d885f32e350098063a36324">
+        <source>The order status was changed, but the payment page could not be closed yet. The module tries again every few minutes. %error%</source>
+        <target>Statusi i porosisë u ndryshua, por faqja e pagesës nuk mund të mbyllej ende. Moduli provon përsëri çdo pak minuta. %error%</target>
+        <note>Line: 134</note>
+      </trans-unit>
+      <trans-unit id="505ef1f0cc1ca398873e4864c5c06249">
+        <source>Refunded %amount% ALL.</source>
+        <target>U rimbursuan %amount% ALL.</target>
+        <note>Line: 136</note>
+      </trans-unit>
+      <trans-unit id="a27e40986427a73ed9cde54712f0f748">
+        <source>Happy Pay confirmed refund %uid%.</source>
+        <target>Happy Pay konfirmoi rimbursimin %uid%.</target>
+        <note>Line: 138</note>
+      </trans-unit>
+      <trans-unit id="4af485bc323b9bb26b22f5a498a6b785">
+        <source>Happy Pay refunded this payment from its own back office (refund %uid%).</source>
+        <target>Happy Pay e rimbursoi këtë pagesë nga sistemi i vet (rimbursimi %uid%).</target>
+        <note>Line: 140</note>
+      </trans-unit>
+      <trans-unit id="2b968bc52724d296b3388ef22d447e49">
+        <source>Happy Pay did not answer the refund of %amount% ALL.</source>
+        <target>Happy Pay nuk iu përgjigj rimbursimit prej %amount% ALL.</target>
+        <note>Line: 142</note>
+      </trans-unit>
+      <trans-unit id="cc673011ac7e2bdd55158583189c3008">
+        <source>The refund of %amount% ALL was refused. %error%</source>
+        <target>Rimbursimi prej %amount% ALL u refuzua. %error%</target>
+        <note>Line: 144</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/src/Refunds.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="76f0ed934de85cc7131910b32ede7714">
+        <source>Refund</source>
+        <target>Rimbursim</target>
+        <note>Line: 41</note>
+      </trans-unit>
+      <trans-unit id="d222a72051400bfc3df595f38bc728f0">
+        <source>Enter an amount between 0.01 and %amount% ALL.</source>
+        <target>Shkruani një shumë nga 0.01 deri në %amount% ALL.</target>
+        <note>Line: 177</note>
+      </trans-unit>
+      <trans-unit id="4beea837074e97dfd663456cc450d28d">
+        <source>Happy Pay did not answer the refund of %amount% ALL, so it is not known yet whether it was carried out. It appears here as soon as Happy Pay confirms it. If it does not by %time%, it was not carried out and you can send it again.</source>
+        <target>Happy Pay nuk iu përgjigj rimbursimit prej %amount% ALL, prandaj nuk dihet ende nëse u krye. Do të shfaqet këtu sapo ta konfirmojë Happy Pay. Nëse nuk shfaqet deri në orën %time%, nuk është kryer dhe mund ta dërgoni përsëri.</target>
+        <note>Line: 221</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/src/SettingsPage.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target>Cilësimet u ruajtën.</target>
+        <note>Line: 69</note>
+      </trans-unit>
+      <trans-unit id="1df526cce147a17a92b6980473ebd995">
+        <source>The settings are saved, but Happy Pay did not accept the credentials. %error%</source>
+        <target>Cilësimet u ruajtën, por Happy Pay nuk i pranoi kredencialet. %error%</target>
+        <note>Line: 82</note>
+      </trans-unit>
+      <trans-unit id="402c5a6fe4c04c7d269c4532baecc8ee">
+        <source>wallet</source>
+        <target>portofol</target>
+        <note>Line: 96</note>
+      </trans-unit>
+      <trans-unit id="0db803559afaed1dc0b59d7e4ccb8566">
+        <source>%number% installment plan(s)</source>
+        <target>%number% plan(e) me këste</target>
+        <note>Line: 100</note>
+      </trans-unit>
+      <trans-unit id="11b848b6f7d39938f9d830de74e323e2">
+        <source>Connected to Happy Pay in Testing mode as "%name%". Available: %methods%. No real money moves.</source>
+        <target>U lidh me Happy Pay në modalitetin e testimit si "%name%". Të disponueshme: %methods%. Nuk lëvizin para të vërteta.</target>
+        <note>Line: 108</note>
+      </trans-unit>
+      <trans-unit id="79b245f72a80a0c0df42026a24385a1e">
+        <source>Connected to Happy Pay in production as "%name%". Available: %methods%. Payments are real.</source>
+        <target>U lidh me Happy Pay në mjedisin real (production) si "%name%". Të disponueshme: %methods%. Pagesat janë të vërteta.</target>
+        <note>Line: 109</note>
+      </trans-unit>
+      <trans-unit id="4e71e39115fbf02c726e58bb4bd83aab">
+        <source>"%field%" must be an address that starts with https://.</source>
+        <target>"%field%" duhet të jetë një adresë që fillon me https://.</target>
+        <note>Line: 123</note>
+      </trans-unit>
+      <trans-unit id="933a382cf19fef6f633edf74d7c49c92">
+        <source>The payment timeout must be between %min% and %max% minutes.</source>
+        <target>Afati i pagesës duhet të jetë nga %min% deri në %max% minuta.</target>
+        <note>Line: 132</note>
+      </trans-unit>
+      <trans-unit id="c1118a1edc6a7d365624eefb914daeb8">
+        <source>Testing mode is on, but these staging credentials are empty: %fields%.</source>
+        <target>Modaliteti i testimit është aktiv, por këto kredenciale të testimit (staging) janë bosh: %fields%.</target>
+        <note>Line: 157</note>
+      </trans-unit>
+      <trans-unit id="631e37d9e2649d64cb8b9162d26999a5">
+        <source>Testing mode is off, but these production credentials are empty: %fields%. Your Happy Pay contact person sends them to you.</source>
+        <target>Modaliteti i testimit është joaktiv, por këto kredenciale reale (production) janë bosh: %fields%. Ato jua dërgon personi juaj i kontaktit në Happy Pay.</target>
+        <note>Line: 158</note>
+      </trans-unit>
+      <trans-unit id="84776b52d946556eb8cc75a49cf0f8f8">
+        <source>The shop needs the currency Albanian lek (ALL). Add it in International &gt; Localization &gt; Currencies.</source>
+        <target>Dyqanit i duhet monedha lek shqiptar (ALL). Shtojeni te International &gt; Localization &gt; Currencies.</target>
+        <note>Line: 161</note>
+      </trans-unit>
+      <trans-unit id="fc7aee355754120ee6847fbf36580995">
+        <source>SSL is off. Happy Pay reports payments to https addresses only. Enable SSL in Shop Parameters &gt; General.</source>
+        <target>SSL është joaktiv. Happy Pay i njofton pagesat vetëm në adresa https. Aktivizoni SSL te Shop Parameters &gt; General.</target>
+        <note>Line: 164</note>
+      </trans-unit>
+      <trans-unit id="589992650a0f44beb2b58ec319c27690">
+        <source>Until this is fixed, Happy Pay is hidden at checkout.</source>
+        <target>Derisa kjo të rregullohet, Happy Pay nuk shfaqet te pagesa.</target>
+        <note>Line: 167</note>
+      </trans-unit>
+      <trans-unit id="098b9d0908d13d19c9174d0a82e118ff">
+        <source>Happy Pay</source>
+        <target>Happy Pay</target>
+        <note>Line: 184</note>
+      </trans-unit>
+      <trans-unit id="00d23a76e43b46dae9ec7aa9dcbebb32">
+        <source>Enabled</source>
+        <target>Aktiv</target>
+        <note>Line: 187</note>
+      </trans-unit>
+      <trans-unit id="4793ee2c8a2ee6656b1f445240d48856">
+        <source>Offer Happy Pay at checkout. Switch it off here rather than disabling the module: a disabled module does not receive the payments of orders that are still open.</source>
+        <target>Ofroni Happy Pay te pagesa. Çaktivizojeni këtu, jo duke çaktivizuar modulin: një modul i çaktivizuar nuk i merr pagesat e porosive që janë ende të hapura.</target>
+        <note>Line: 188</note>
+      </trans-unit>
+      <trans-unit id="f0fffd3435eaafbcc1a740bb79de1e9d">
+        <source>Testing mode</source>
+        <target>Modaliteti i testimit</target>
+        <note>Line: 192</note>
+      </trans-unit>
+      <trans-unit id="524c11a09459da32e6193a515c15c609">
+        <source>Yes: payments run on the Happy Pay staging environment with the staging credentials, no real money moves, and customers see a test notice at checkout. No: real payments with the production credentials.</source>
+        <target>Po: pagesat kryhen në mjedisin e testimit (staging) të Happy Pay me kredencialet e testimit, nuk lëvizin para të vërteta dhe klientët shohin një njoftim prove te pagesa. Jo: pagesa të vërteta me kredencialet reale (production).</target>
+        <note>Line: 193</note>
+      </trans-unit>
+      <trans-unit id="17b539574ab6cc46085a63990e1edbbc">
+        <source>Staging credentials</source>
+        <target>Kredencialet e testimit (staging)</target>
+        <note>Line: 197</note>
+      </trans-unit>
+      <trans-unit id="10214138b138d5e724b9d08e8b4e2da4">
+        <source>Used while Testing mode is on. You get them from your Happy Pay contact person.</source>
+        <target>Përdoren kur modaliteti i testimit është aktiv. Jua jep personi juaj i kontaktit në Happy Pay.</target>
+        <note>Line: 199</note>
+      </trans-unit>
+      <trans-unit id="49c87f12f3e694a3a4b417d45b8be06c">
+        <source>Production credentials</source>
+        <target>Kredencialet reale (production)</target>
+        <note>Line: 203</note>
+      </trans-unit>
+      <trans-unit id="3ca3362d95fc803a00e3a12c40962251">
+        <source>Used when Testing mode is off. Your Happy Pay contact person sends you all of these values when you go live.</source>
+        <target>Përdoren kur modaliteti i testimit është joaktiv. Të gjitha këto vlera jua dërgon personi juaj i kontaktit në Happy Pay kur të kaloni në pagesa reale.</target>
+        <note>Line: 205</note>
+      </trans-unit>
+      <trans-unit id="9b6545e4cea9b4ad4979d41bb9170e2b">
+        <source>Advanced</source>
+        <target>Të avancuara</target>
+        <note>Line: 208</note>
+      </trans-unit>
+      <trans-unit id="af2d4adf55375938ee85a05ab300decc">
+        <source>Payment timeout</source>
+        <target>Afati i pagesës</target>
+        <note>Line: 212</note>
+      </trans-unit>
+      <trans-unit id="640fd0cc0ffa0316ae087652871f4486">
+        <source>minutes</source>
+        <target>minuta</target>
+        <note>Line: 213</note>
+      </trans-unit>
+      <trans-unit id="8c602b9bdb457438d81168c5024ef67f">
+        <source>Orders that are not paid in this time are cancelled together with their payment page.</source>
+        <target>Porositë që nuk paguhen brenda këtij afati anulohen bashkë me faqen e tyre të pagesës.</target>
+        <note>Line: 215</note>
+      </trans-unit>
+      <trans-unit id="0bb299100857f9bca3538ce6e2325acd">
+        <source>Detailed log in production</source>
+        <target>Regjistër i detajuar në production</target>
+        <note>Line: 219</note>
+      </trans-unit>
+      <trans-unit id="3fb4ac40939a1efe2b9552a7e15a7cb9">
+        <source>Writes full requests and answers to the log. In Testing mode they are always written. Keys and signatures are never written.</source>
+        <target>Shkruan kërkesat dhe përgjigjet e plota në regjistër. Në modalitetin e testimit shkruhen gjithmonë. Çelësat dhe nënshkrimet nuk shkruhen kurrë.</target>
+        <note>Line: 220</note>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Ruaj</target>
+        <note>Line: 232</note>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target>Po</target>
+        <note>Line: 245</note>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target>Jo</target>
+        <note>Line: 246</note>
+      </trans-unit>
+      <trans-unit id="83c5740e658110dbe95315ad2a54dc23">
+        <source>Saved. Leave the field empty to keep it.</source>
+        <target>I ruajtur. Lëreni fushën bosh për ta mbajtur.</target>
+        <note>Line: 262</note>
+      </trans-unit>
+      <trans-unit id="e6b5901c6d4aa25347ac0cd0015d0528">
+        <source>Not entered yet.</source>
+        <target>Nuk është futur ende.</target>
+        <note>Line: 263</note>
+      </trans-unit>
+      <trans-unit id="1f37743cdcdef44b3d80e8c166c6c3ce">
+        <source>API URL</source>
+        <target>API URL</target>
+        <note>Line: 276</note>
+      </trans-unit>
+      <trans-unit id="9deb4807a73db0f73c602248395ebca3">
+        <source>Payment page URL</source>
+        <target>Payment page URL</target>
+        <note>Line: 277</note>
+      </trans-unit>
+      <trans-unit id="47b84fd1609df93c987377c912e3baf1">
+        <source>Access key</source>
+        <target>Access key</target>
+        <note>Line: 278</note>
+      </trans-unit>
+      <trans-unit id="952bf87c967660b7bbd4e1eb08cefc92">
+        <source>Secret key</source>
+        <target>Secret key</target>
+        <note>Line: 279</note>
+      </trans-unit>
+      <trans-unit id="4a2b8989fce26f73fbc20ac9b27a614d">
+        <source>Terminal UUID</source>
+        <target>Terminal UUID</target>
+        <note>Line: 280</note>
+      </trans-unit>
+      <trans-unit id="0800b5c96d29f58aad7666cb358664a0">
+        <source>Category UID</source>
+        <target>Category UID</target>
+        <note>Line: 281</note>
+      </trans-unit>
+      <trans-unit id="7361647c8491c588a2949728cacbea5e">
+        <source>Merchant name</source>
+        <target>Merchant name</target>
+        <note>Line: 282</note>
+      </trans-unit>
+      <trans-unit id="4589f1a684ab454976165e73d7bef912">
+        <source>Merchant category code (MCC)</source>
+        <target>Merchant category code (MCC)</target>
+        <note>Line: 283</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/views/templates/admin/information.tpl" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="7dadd2a40e4e22f3f642fc1895343e08">
+        <source>Good to know</source>
+        <target>Mirë të dihet</target>
+        <note>Line: 6</note>
+      </trans-unit>
+      <trans-unit id="daef64964ee3b9b904f5d467586e217f">
+        <source>Payments</source>
+        <target>Pagesat</target>
+        <note>Line: 8</note>
+      </trans-unit>
+      <trans-unit id="de9a3ee3fa8a427f963b39c965c60afd">
+        <source>Happy Pay reports every payment to this address. It must be reachable from the internet, without a password:</source>
+        <target>Happy Pay e njofton çdo pagesë në këtë adresë. Ajo duhet të jetë e arritshme nga interneti, pa fjalëkalim:</target>
+        <note>Line: 10</note>
+      </trans-unit>
+      <trans-unit id="f3926efd8b5b4c98ae5550361a5c2e78">
+        <source>Regular check</source>
+        <target>Kontrolli i rregullt</target>
+        <note>Line: 13</note>
+      </trans-unit>
+      <trans-unit id="d748274feafdcf10a18341ab9b06e330">
+        <source>Every 5 minutes, while the shop has visitors, the module fetches the status of orders that wait for a payment and cancels those that waited too long. A cron job is only needed for shops with few visitors:</source>
+        <target>Çdo 5 minuta, sa kohë që dyqani ka vizitorë, moduli merr statusin e porosive që presin pagesën dhe anulon ato që kanë pritur shumë gjatë. Një cron job nevojitet vetëm për dyqanet me pak vizitorë:</target>
+        <note>Line: 16</note>
+      </trans-unit>
+      <trans-unit id="492a2f970dd5d6a682a8e5c085e6265b">
+        <source>Add this cron job on your server. It fetches the status of orders that wait for a payment and cancels those that waited too long:</source>
+        <target>Shtojeni këtë cron job në serverin tuaj. Ai merr statusin e porosive që presin pagesën dhe anulon ato që kanë pritur shumë gjatë:</target>
+        <note>Line: 18</note>
+      </trans-unit>
+      <trans-unit id="c28717ac861a00588e351439b5164bcf">
+        <source>Last check: %date%</source>
+        <target>Kontrolli i fundit: %date%</target>
+        <note>Line: 23</note>
+      </trans-unit>
+      <trans-unit id="0ea55efa549416f4332d9bd44c164e25">
+        <source>It has not run yet.</source>
+        <target>Nuk është kryer ende.</target>
+        <note>Line: 25</note>
+      </trans-unit>
+      <trans-unit id="ce0be71e33226e4c1db2bcea5959f16b">
+        <source>Log</source>
+        <target>Regjistri</target>
+        <note>Line: 29</note>
+      </trans-unit>
+      <trans-unit id="801ab24683a4a8c433c6eb40c48bcd9d">
+        <source>Download</source>
+        <target>Shkarko</target>
+        <note>Line: 32</note>
+      </trans-unit>
+      <trans-unit id="6a26f548831e6a8c26bfbbd9f6ec61e0">
+        <source>Help</source>
+        <target>Ndihmë</target>
+        <note>Line: 35</note>
+      </trans-unit>
+      <trans-unit id="5b6cf869265c13af8566f192b4ab3d2a">
+        <source>Documentation</source>
+        <target>Dokumentacioni</target>
+        <note>Line: 37</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/views/templates/admin/order_panel.tpl" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="e01c6a4bf4d990c9f335d4f483b493ac">
+        <source>TESTING MODE</source>
+        <target>MODALITET TESTIMI</target>
+        <note>Line: 10</note>
+      </trans-unit>
+      <trans-unit id="3417f9e270813514497d0be0137e3053">
+        <source>This is a test payment. No real money was received. Do not ship this order.</source>
+        <target>Kjo është një pagesë prove. Nuk u morën para të vërteta. Mos e dërgoni këtë porosi.</target>
+        <note>Line: 17</note>
+      </trans-unit>
+      <trans-unit id="f32124ebc47b9d9e36be81f97461c7fc">
+        <source>Fetch the status now</source>
+        <target>Merr statusin tani</target>
+        <note>Line: 35</note>
+      </trans-unit>
+      <trans-unit id="53beb26d8bca00f56fbd295fdee83459">
+        <source>Refunds</source>
+        <target>Rimbursimet</target>
+        <note>Line: 41</note>
+      </trans-unit>
+      <trans-unit id="6de607dd74802d7701ae9621cbc231b3">
+        <source>Amount: see the Happy Pay back office</source>
+        <target>Shuma: shihni sistemin e Happy Pay</target>
+        <note>Line: 48</note>
+      </trans-unit>
+      <trans-unit id="6d72247c72356ffe8860e820b9305068">
+        <source>Not answered yet</source>
+        <target>Pa përgjigje ende</target>
+        <note>Line: 52</note>
+      </trans-unit>
+      <trans-unit id="205bc73c4ab4286a1fb9d4c18322777c">
+        <source>Confirmed</source>
+        <target>Konfirmuar</target>
+        <note>Line: 54</note>
+      </trans-unit>
+      <trans-unit id="382ab522931673c11e398ead1b7b1678">
+        <source>Accepted</source>
+        <target>Pranuar</target>
+        <note>Line: 56</note>
+      </trans-unit>
+      <trans-unit id="860adaf75f15b87aa3ca106050b3114a">
+        <source>Returns of installment orders are agreed with your Happy Pay contact person.</source>
+        <target>Për kthimet e porosive me këste merruni vesh me personin tuaj të kontaktit në Happy Pay.</target>
+        <note>Line: 66</note>
+      </trans-unit>
+      <trans-unit id="34be46b3ff3f908ac564604f65233cb2">
+        <source>Send this amount back to the customer now?</source>
+        <target>Ta kthejmë tani këtë shumë te klienti?</target>
+        <note>Line: 70</note>
+      </trans-unit>
+      <trans-unit id="4accc214bad1cf57e301735317e8d513">
+        <source>Amount (ALL)</source>
+        <target>Shuma (ALL)</target>
+        <note>Line: 71</note>
+      </trans-unit>
+      <trans-unit id="fffcb4d1e12c96b2f571f77ad25878b8">
+        <source>Reason</source>
+        <target>Arsyeja</target>
+        <note>Line: 74</note>
+      </trans-unit>
+      <trans-unit id="cc98e4c4ac1b43c0b365bd6e48142704">
+        <source>Refund with Happy Pay</source>
+        <target>Rimburso me Happy Pay</target>
+        <note>Line: 77</note>
+      </trans-unit>
+      <trans-unit id="3b5c4a88b1aa2d1e86e11f7e681f29dd">
+        <source>Sends the money back at once. A PrestaShop credit slip documents a return, but does not send money.</source>
+        <target>Paratë kthehen menjëherë. Një credit slip i PrestaShop dokumenton kthimin, por nuk dërgon para.</target>
+        <note>Line: 81</note>
+      </trans-unit>
+      <trans-unit id="657f7bdf5bd78137bea4326dd50a5302">
+        <source>The payment is refunded completely.</source>
+        <target>Pagesa është rimbursuar plotësisht.</target>
+        <note>Line: 85</note>
+      </trans-unit>
+      <trans-unit id="16d2b386b2034b9488996466aaae0b57">
+        <source>History</source>
+        <target>Historiku</target>
+        <note>Line: 89</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

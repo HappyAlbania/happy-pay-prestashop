@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="modules/happypay/controllers/front/return.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="efaf7dcc147d3efdd5a3d61c1ea51481">
+        <source>The payment was not completed. You can try again or choose another payment method.</source>
+        <target>Pagesa nuk u përfundua. Mund të provoni përsëri ose të zgjidhni një mënyrë tjetër pagese.</target>
+        <note>Line: 53</note>
+      </trans-unit>
+      <trans-unit id="ef67c139cb729a290e657ee25eba9a8a">
+        <source>Confirming your payment</source>
+        <target>Konfirmimi i pagesës</target>
+        <note>Line: 83</note>
+      </trans-unit>
+      <trans-unit id="c7bdc84b668192cc3ece633842f6aa48">
+        <source>Your payment could not be cancelled right now. Please try again in a few minutes.</source>
+        <target>Pagesa juaj nuk mund të anulohet për momentin. Ju lutemi provoni përsëri pas disa minutash.</target>
+        <note>Line: 122</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/controllers/front/validation.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="5a3ed355b8a2dd1e9702127d1129ae75">
+        <source>Your order could not be placed. Please check your cart and try again.</source>
+        <target>Porosia juaj nuk mund të kryhej. Ju lutemi kontrolloni shportën dhe provoni përsëri.</target>
+        <note>Line: 45</note>
+      </trans-unit>
+      <trans-unit id="f5b925063d4a76f306dbe051cbc6404e">
+        <source>Happy Pay is not available for this order. Please choose another payment method.</source>
+        <target>Happy Pay nuk është i disponueshëm për këtë porosi. Ju lutemi zgjidhni një mënyrë tjetër pagese.</target>
+        <note>Line: 48</note>
+      </trans-unit>
+      <trans-unit id="08452dc1f7a7b6902f4521971d58dcb5">
+        <source>Happy Pay is not available right now. Please try again or choose another payment method.</source>
+        <target>Happy Pay nuk është i disponueshëm për momentin. Ju lutemi provoni përsëri ose zgjidhni një mënyrë tjetër pagese.</target>
+        <note>Line: 53</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/happypay.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="863f923d5964964d5e8098f4343e14e3">
+        <source>Pay with Happy Pay</source>
+        <target>Paguaj me Happy Pay</target>
+        <note>Line: 97</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/src/Payments.php" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="74e9b74a7a41dff5c47ff047c4356503">
+        <source>Other costs</source>
+        <target>Kosto të tjera</target>
+        <note>Line: 359</note>
+      </trans-unit>
+      <trans-unit id="ea9cf7e47ff33b2be14e6dd07cbcefc6">
+        <source>Shipping</source>
+        <target>Dërgesa</target>
+        <note>Line: 401</note>
+      </trans-unit>
+      <trans-unit id="484f5a79672cebe198ebdde45a1d672f">
+        <source>Gift wrapping</source>
+        <target>Paketimi si dhuratë</target>
+        <note>Line: 406</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/views/templates/front/return.tpl" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="c206e54ef3978c16ef4244f50dae52d3">
+        <source>We are confirming your payment</source>
+        <target>Po konfirmojmë pagesën tuaj</target>
+        <note>Line: 8</note>
+      </trans-unit>
+      <trans-unit id="85adf5a5119f6461377780e1f8a7eda6">
+        <source>Your payment is not confirmed yet</source>
+        <target>Pagesa juaj nuk është konfirmuar ende</target>
+        <note>Line: 9</note>
+      </trans-unit>
+      <trans-unit id="2760b74e9b519d3b4c809352e4ec6bb9">
+        <source>This takes a few seconds. Please keep this page open.</source>
+        <target>Kjo zgjat disa sekonda. Ju lutemi mbajeni hapur këtë faqe.</target>
+        <note>Line: 15</note>
+      </trans-unit>
+      <trans-unit id="e70a4aef5d38734efb1beed5f9c18c99">
+        <source>Order %reference% is saved. If you have already paid, you do not need to do anything: you will get an email as soon as the payment is confirmed.</source>
+        <target>Porosia %reference% është ruajtur. Nëse keni paguar tashmë, nuk keni nevojë të bëni asgjë: do të merrni një email sapo pagesa të konfirmohet.</target>
+        <note>Line: 19</note>
+      </trans-unit>
+      <trans-unit id="e79ca6d0f6da641617cce8439ec14805">
+        <source>If you have not finished, you can go back to the payment page.</source>
+        <target>Nëse nuk keni përfunduar, mund të ktheheni te faqja e pagesës.</target>
+        <note>Line: 21</note>
+      </trans-unit>
+      <trans-unit id="7d75e40ac9e6f033fa977c10ae045b11">
+        <source>Continue the payment</source>
+        <target>Vazhdo pagesën</target>
+        <note>Line: 23</note>
+      </trans-unit>
+      <trans-unit id="7cf37d1bcfb5bc39aed23c66c5e4c892">
+        <source>Check again</source>
+        <target>Kontrollo përsëri</target>
+        <note>Line: 24</note>
+      </trans-unit>
+      <trans-unit id="49d8e3a38a7274ef241fcb8643d0956f">
+        <source>Cancel the order and get my cart back</source>
+        <target>Anulo porosinë dhe ma kthe shportën</target>
+        <note>Line: 26</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/views/templates/hook/open_payment.tpl" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="2098da2d2ba657e3148a7bf4cb8dd676">
+        <source>Order %reference% is waiting for your payment.</source>
+        <target>Porosia %reference% është në pritje të pagesës suaj.</target>
+        <note>Line: 5</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="modules/happypay/views/templates/hook/payment_option.tpl" source-language="en-US" target-language="sq-AL" datatype="plaintext">
+    <body>
+      <trans-unit id="aa6314f4a797d28e8e2919f5f74ed7ae">
+        <source>Pay with your Happy Wallet or in monthly installments. You complete the payment on the Happy Pay page.</source>
+        <target>Paguani me Happy Wallet ose me këste mujore. Pagesën e përfundoni në faqen e Happy Pay.</target>
+        <note>Line: 5</note>
+      </trans-unit>
+      <trans-unit id="671086680932a40b647ce3978292c464">
+        <source>Testing mode: this is a test payment. No real money is charged and the order will not be shipped.</source>
+        <target>Modalitet testimi: kjo është një pagesë prove. Nuk tërhiqen para të vërteta dhe porosia nuk do të dërgohet.</target>
+        <note>Line: 8</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

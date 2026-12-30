@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Merchant account, credentials, payouts
+    url: https://happy.al/
+    about: Please ask your Happy Pay contact person. No account yet? Write to the business team.
+  - name: Security problem
+    url: https://github.com/HappyAlbania/happy-pay-prestashop/security/advisories/new
+    about: Please report it privately, not as an issue.

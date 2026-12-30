@@ -1,0 +1,28 @@
+name: Release
+
+# Push a tag such as v1.2.3 to publish that version with its ZIP file.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check that the version is the same everywhere
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          grep -q "const VERSION = '$version';" happypay.php
+          grep -q "^## $version " CHANGELOG.md
+      - run: bin/build-zip.sh
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v heading="## $version " 'index($0, heading) == 1 { found = 1; next } /^## / { found = 0 } found' CHANGELOG.md > notes.md
+          gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$version" --notes-file notes.md

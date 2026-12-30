@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in the module does not work as documented
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please look at [Troubleshooting](https://github.com/HappyAlbania/happy-pay-prestashop/blob/main/docs/troubleshooting.md) first.
+        **This page is public.** Never post access keys, secret keys, or names, addresses and emails of customers.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: Module 1.0.0, PrestaShop 9.2.2, PHP 8.3
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Testing mode
+      options: ['On (staging)', 'Off (production)']
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, what happened, what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Lines around the problem from var/logs/happypay.log. The settings page has a download link.
+      render: text

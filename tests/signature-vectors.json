@@ -1,0 +1,53 @@
+{
+  "secret_key": "example-secret-key",
+  "vectors": [
+    {
+      "name": "keys are sorted at every level",
+      "body": "{\"b\":\"2\",\"a\":{\"d\":1,\"c\":\"x\"}}",
+      "canonical_json": "{\"a\":{\"c\":\"x\",\"d\":1},\"b\":\"2\"}",
+      "signature": "7b84ac73801721b8ffb058d221964fbc83a9e328d8a3cd1cb6be811070571f96"
+    },
+    {
+      "name": "nulls and empty strings are removed, zero and false stay",
+      "body": "{\"a\":null,\"b\":\"\",\"c\":0,\"d\":false,\"e\":[null,\"\",1]}",
+      "canonical_json": "{\"c\":0,\"d\":false,\"e\":[1]}",
+      "signature": "c832cd80d4a17306fd6013f7a5e2319ca946b655e2dc2fab60966376e520ab1e"
+    },
+    {
+      "name": "letters and slashes are not escaped",
+      "body": "{\"name\":\"\u00c7okollat\u00eb \\\"70%\\\"\",\"url\":\"https://example.com/a/b\"}",
+      "canonical_json": "{\"name\":\"\u00c7okollat\u00eb \\\"70%\\\"\",\"url\":\"https://example.com/a/b\"}",
+      "signature": "315614ef0e86c0e34e22bf526059cf7549b99c07a6897739f6859fde058104ab"
+    },
+    {
+      "name": "empty objects stay objects, empty lists stay lists",
+      "body": "{\"a\":{},\"b\":[],\"c\":{\"d\":null}}",
+      "canonical_json": "{\"a\":{},\"b\":[],\"c\":{}}",
+      "signature": "d4f7128326470ddc3e100832ac44d9895891ae52f9b904a29cc18d9a2b15488d"
+    },
+    {
+      "name": "decimals keep their zero",
+      "body": "{\"a\":0.0,\"b\":1500.0,\"c\":58900.5}",
+      "canonical_json": "{\"a\":0.0,\"b\":1500.0,\"c\":58900.5}",
+      "signature": "8743e20bebe35ea0e038fb188fa9488db5bac092dbe3ee854cab2d85ff3e3ff7"
+    },
+    {
+      "name": "the signature itself is not signed",
+      "body": "{\"a\":\"1\",\"signature\":\"abc\"}",
+      "canonical_json": "{\"a\":\"1\"}",
+      "signature": "b601579fe568d8063824658a1eae9d0241b902cdf4735540d493ae5dbca65724"
+    },
+    {
+      "name": "line separators are not escaped",
+      "body": "{\"a\":\"x\\u2028y\\u2029z\"}",
+      "canonical_json": "{\"a\":\"x\u2028y\u2029z\"}",
+      "signature": "091edee8a137fec5b09110177e3bfc3241aa91918e6eb83ce7bf3135357e009b"
+    },
+    {
+      "name": "numeric keys are sorted as text",
+      "body": "{\"10\":\"a\",\"9\":\"b\",\"1\":\"c\"}",
+      "canonical_json": "{\"1\":\"c\",\"10\":\"a\",\"9\":\"b\"}",
+      "signature": "112a431ac76826f4b0f810efbe00fb95a415bd17878923387d07017908313d11"
+    }
+  ]
+}
